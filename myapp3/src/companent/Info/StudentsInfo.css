@@ -1,0 +1,22 @@
+
+.info {
+    width: 350px;
+    padding: 25px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin-left: auto;
+}
+
+.info h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.info p {
+    padding: 10px;
+    margin: 8px 0;
+    background-color: white;
+    border-radius: 6px;
+    font-size: 15px;
+}
