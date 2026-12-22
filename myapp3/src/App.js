@@ -1,7 +1,7 @@
 import "./App.css";
 import { useState } from "react";
-import Form from "./companent/Forms/Form";
-import StudentsInfo from "./companent/Info/StudentsInfo";
+import Form from "./components/Forms/Form";
+import StudentsInfo from "./components/Info/StudentsInfo";
 
 export default function App() {
   const [student, setStudent] = useState(null);
